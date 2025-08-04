@@ -26,6 +26,7 @@ const menuitems = [
       { title: "Wine Cooler Repair", path: "/services/wine-cooler-repair-los-angeles/" },
       { title: "Wine Cellar Repair", path: "/services/wine-cellar-repair-los-angeles/" },
       { title: "Induction Cooktop Repair", path: "/services/induction-cooktop-repair-los-angeles/" },
+      /*{ title: "Test", path: "/test/" }*/
     ],
   },
   {
@@ -60,7 +61,7 @@ const menuitems = [
     { title: "Water Heater Repair", path: "/services/water-heater-repair-los-angeles/" },
     { title: "Wall Heater Repair", path: "/services/wall-heater-repair-los-angeles/" },
     { title: "Air Conditioner Repair", path: "/services/air-conditioner-repair-los-angeles/" },
-    { title: "Air Ducts Cleaning and Repair", path: "/services/air-ducts-cleaning-and-repair-los-angeles/" },
+    { title: "Air Duct Cleaning", path: "/hvac/air-duct-cleaning/" },
     ],
   },
 
@@ -69,35 +70,36 @@ const menuitems = [
     path: "/areas/los-angeles-and-surrounding-areas/",
     children: [
     
-    { title: "Alhambra", path: "/areas/alhambra/"},
-    { title: "Beverly Hills", path: "/areas/beverly-hills/"},
-    { title: "Brentwood", path: "/areas/brentwood/" },
+    { title: "Alhambra", path: "/alhambra/"},
+    { title: "Anaheim", path: "/areas/appliance-repair-anaheim/"},
+    { title: "Beverly Hills", path: "/beverly-hills/"},
+    { title: "Brentwood", path: "/brentwood/" },
     { title: "Burbank", path: "/areas/burbank/"},
-    { title: "Culver City", path: "/areas/culver-city/" },
+    { title: "Culver City", path: "/culver-city/" },
     { title: "Downtown Los Angeles", path: "/areas/downtown-los-angeles/"},
     { title: "East Hollywood", path: "/areas/east-hollywood/"},
-    { title: "Glendale", path: "/areas/glendale/"},
-    { title: "Glessell Park", path: "/areas/glessell-park/"},
-    { title: "Hollywood", path: "/areas/hollywood/"},
-    { title: "Hollywood Hills", path: "/areas/hollywood-hills/"},
-    { title: "Ladera Heights", path: "/areas/ladera-heights/"},
-      { title: "Los Angeles", path: "/areas/los-angeles/" },
-      { title: "Los Feliz", path: "/areas/los-feliz/" },
+    { title: "Glendale", path: "/glendale/"},
+    { title: "Glassell Park", path: "/glassell-park/"},
+    { title: "Hollywood", path: "/hollywood/"},
+    { title: "Hollywood Hills", path: "/hollywood-hills/"},
+    { title: "Ladera Heights", path: "/ladera-heights/"},
+      { title: "Los Angeles", path: "/los-angeles/" },
+      { title: "Los Feliz", path: "/los-feliz/" },
       { title: "Los Angeles County", path: "/areas/los-angeles-and-surrounding-areas/"},
       { title: "Malibu", path: "/areas/malibu/" },
-      { title: "Marina Del Rey", path: "/areas/marina-del-rey/" },
-      { title: "Monterey Park", path: "/areas/monterey-park/"},
-      { title: "North Hollywood", path: "/areas/north-hollywood/"},
-      { title: "Pacific Palisades", path: "/areas/pacific-palisades/"},
-      { title: "Pasadena", path: "/areas/pasadena/" },
-      { title: "Playa Del Rey", path: "/areas/playa-del-rey/"},
-      { title: "San Marino", path: "/areas/san-marino/"},
-      { title: "Santa Monica", path: "/areas/santa-monica/" },
-      { title: "Silver Lake", path: "/areas/silver-lake/" },
-      { title: "South Pasadena", path: "/areas/south-pasadena/"},
+      { title: "Marina Del Rey", path: "/marina-del-rey/" },
+      { title: "Monterey Park", path: "/monterey-park/"},
+      { title: "North Hollywood", path: "/north-hollywood/"},
+      { title: "Pacific Palisades", path: "/pacific-palisades/"},
+      { title: "Pasadena", path: "/pasadena/" },
+      { title: "Playa Del Rey", path: "/playa-del-rey/"},
+      { title: "San Marino", path: "/san-marino/"},
+      { title: "Santa Monica", path: "/santa-monica/" },
+      { title: "Silver Lake", path: "/silver-lake/" },
+      { title: "South Pasadena", path: "/south-pasadena/"},
       { title: "Thousand Oaks", path: "/areas/thousand-oaks/"},
-      { title: "West Hollywood", path: "/areas/west-hollywood/"},  
-      
+      { title: "West Hollywood", path: "/west-hollywood/"},
+      { title: "Irvine", path: "/irvine/"},  
     ],
   },
 
@@ -115,7 +117,23 @@ const menuitems = [
       { title: "GE", path: "/brands/ge-repair/" },
       { title: "Frigidaire", path: "/brands/frigidaire-repair/" },
       { title: "Kenmore", path: "/brands/kenmore-repair/" },
+      { title: "KitchenAid", path: "/brand-kitchenaid-appliance-repair/" },
+      { title: "Sub-Zero", path: "/brand-subzero-appliance-repair/" },
+      { title: "Haier", path: "/brand-haier-appliance-repair/" },
+      { title: "Amana", path: "/brand-amana-appliance-repair/" },
       { title: "Electrolux", path: "/brands/electrolux-repair/" },
+      { title: "Thermador", path: "/brand-thermador-appliance-repair/" },
+      { title: "Fisher-Paykel", path: "/brand-fisher-paykel-appliance-repair/" },
+      { title: "JannAir", path: "/brand-jannair-appliance-repair/" },
+      { title: "Hotpoint", path: "/brand-hotpoint-appliance-repair/" },
+      { title: "Magic Chef", path: "/brand-magic-chef-appliance-repair/" },
+      { title: "Dacor", path: "/brand-dacor-appliance-repair/" },
+      { title: "Miele", path: "/brand-miele-appliance-repair/" },
+      { title: "Speed-Queen", path: "/brand-speed-queen-appliance-repair/" },
+      { title: "Roper", path: "/brand-roper-appliance-repair/" },
+      { title: "Asko", path: "/brand-asko-appliance-repair/" },
+      { title: "Gaggenau", path: "/brand-gaggenau-appliance-repair/" },
+      
     ],
   },
   
@@ -236,6 +254,10 @@ const menuitems = [
         title: "Commercial Showcase Refrigerator Repair Cost",
         path: "/price-list/commercial-showcase-refrigerator-repair-cost/",
       },
+      {
+        title: "directories",
+        path: "/directories/",
+      },
     ],
   },
 ];
@@ -253,7 +275,7 @@ const menuitems = [
                     class="font-bold text-slate-800 logo-header"
                     style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;"
                     ><img
-                      src="/images/same-day-appalince-repair-logo-2.webp"
+                      src="/images/same-day-appliance-repair-logo-2.webp"
                       title="Same Day Appliance Repair Services"
                       width="238"
                       height="106" alt=" Same Day Appliance Repair Services homepage"
@@ -265,21 +287,11 @@ const menuitems = [
               <div class="hidden lg:flex items-center gap-4">
                 <div class="header-bootun">
                   <div class="call-header">
-                    <a href="tel:+13238704790">(323) 870-4790</a>
+                    <a onclick="return gtag_report_conversion('tel:323-870-4790');" 
+                     href="tel:+13238704790">(323) 870-4790</a>
                   </div>
 
-                  <!--Start of Housecallpro Online booking button-->
-                  <button
-                    data-token="9e68ce292ba246dbba0fe928b98791f7"
-                    data-orgname="Same-Day-Appliance-Repair"
-                    class="hcp-button"
-                    onclick="HCPWidget.openModal()">
-                    BOOK NOW!
-                  </button>
-                  <script
-                    async
-                    src="https://online-booking.housecallpro.com/script.js?token=9e68ce292ba246dbba0fe928b98791f7&orgName=Same-Day-Appliance-Repair"
-                  ></script>
+                  
                 </div>
               </div>
 
@@ -287,7 +299,7 @@ const menuitems = [
               <div class="block lg:hidden">
                 <div class="header-bootun-1024">
                   <div class="call-header-1024">
-                    <a href="tel:+13238704790">(323) 870-4790</a>
+                    <a onclick="return gtag_report_conversion('tel:323-870-4790');" href="tel:+13238704790">(323) 870-4790</a>
                   </div>
                 </div>
                 <MenuIcon class="w-4 h-4 text-gray-800" />
@@ -327,7 +339,8 @@ const menuitems = [
               </ul>
               <!--Red Buttons In the black header on Mobile-->
               <div class="lg:hidden flex items-center mt-3 gap-4">
-                <Link href="tel:+14243250520" style="muted" block size="md"
+                <Link onclick="return gtag_report_conversion('tel:323-870-4790');" 
+                 href="tel:+14243250520" style="muted" block size="md"
                   >CALL: (323) 870-4790</Link
                 >
 
@@ -339,37 +352,16 @@ const menuitems = [
                   onclick="HCPWidget.openModal()">
                   Book!
                 </button>
-                <script
+             <!-- <script
                   async
                   src="https://online-booking.housecallpro.com/script.js?token=9e68ce292ba246dbba0fe928b98791f7&orgName=Same-Day-Appliance-Repair"
-                ></script>
+                ></script>-->
                 <!--End of Housecallpro Online booking button-->
               </div>
               <!--End Red Buttons In the black header on Mobile-->
             </MenuItems>
           </Astronav>
         </div>
-
-        <!-- <div class="hidden lg:flex items-center gap-4">
-            <div class="header-bootun">
-              <div class="call-header">
-                <a href="tel:+13238704790">(424) (323) 870-4790</a>
-              </div>
-
-            
-              <button
-                data-token="9e68ce292ba246dbba0fe928b98791f7"
-                data-orgname="Same-Day-Appliance-Repair"
-                class="hcp-button"
-                onClick="HCPWidget.openModal()">
-                BOOK NOW!
-              </button>
-              <script
-                async
-                src="https://online-booking.housecallpro.com/script.js?token=9e68ce292ba246dbba0fe928b98791f7&orgName=Same-Day-Appliance-Repair"
-              ></script>
-            </div>
-          </div> -->
       </div>
     </header>
   </Container>

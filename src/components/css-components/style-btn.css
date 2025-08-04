@@ -1,27 +1,14 @@
-*,
-*:before,
-*:after {
-  margin: 0;
-  padding: 0;
-  border: 0;
-  list-style: none;
-  text-decoration: none;
-  box-sizing: border-box;
+
+.button-call-global a {
+  padding: 14px 6px;
+  font-size:0.8em;
 }
-
-
 .full-button-global {
   max-width: 400px;
   display: inline-flex;
   margin: 15px 0px;
+
 }
-
-
-
-
-
-
-
 .button-top-global {
   display: inline-block;
   width: 50px;
@@ -29,7 +16,7 @@
   margin: 0 10px 0 0;
   background-color: #090909;
   border-radius: 7px;
-  box-shadow: 0px 2px 4px -1px rgb(0 0 0 / 20%), 0px 4px 5px 0px rgb(0 0 0 / 14%), 0px 1px 10px 0px rgb(0 0 0 / 12%);
+  box-shadow: 0px 2px 4px -1px rgb(0 0 0 / 20%), 0px 4px 5px 0px rgb(0 0 0 / 14%), 0px 1px 10px 0px rgba(48, 34, 34, 0.12);
 }
 
 /* .button-top-global:hover {
@@ -40,6 +27,7 @@
   display: grid;
   color: #fff;
   text-align: center;
+  font-size: 0.8em;
 }
 
 .button-top-global svg {
@@ -47,19 +35,10 @@
 }
 
 .button-top-global p {
-  line-height: 20px ;
+  line-height: 1em ;
   margin: -5px 0 3px 0 !important;
   color: #fff !important;
 }
-
-
-
-
-
-
-
-
-
 
 
 .button-book-global {
@@ -101,15 +80,13 @@
   white-space: nowrap;
   box-shadow: 0px 2px 4px -1px rgb(0 0 0 / 20%), 0px 4px 5px 0px rgb(0 0 0 / 14%), 0px 1px 10px 0px rgb(0 0 0 / 12%);
   text-shadow: 1.2px 1.2px 2px black;
+  
 }
 
 .button-book-global:hover button {
   background-color: black;
   transition: 0.25s;
 }
-
-
-
 .button-call-global {
   /* display: inline-block; */
   display: grid;
@@ -119,9 +96,9 @@
   box-shadow: inset 0px 2px 4px -1px rgb(0 0 0 / 20%), 0px 4px 5px 0px rgb(0 0 0 / 14%), 0px 1px 10px 0px rgb(0 0 0 / 12%);
   border-radius: 7px;
   align-self: center;
+  margin:5px;
   justify-self: center;
 }
-
 .button-call-global a {
   padding: 13px 24px;
   width: auto;
@@ -138,14 +115,10 @@
 }
 
 .button-call-global:hover {
-  background-color: black;
+  background-color: #333;
+  border:1px solid red;
   transition: 0.25s;
 }
-
-
-
-
-
 
 
 @media (max-width:768px) {
@@ -156,17 +129,13 @@
 
   .button-book-global {
     margin: 0 6px 0 0;
+    margin:5px;
   }
 
 
   .button-book-global button {
     padding: 7px 6px;
-    font-size: 14px;
-  }
-
-  .button-call-global a {
-    padding: 14px 6px;
-    font-size: 15px;
+    font-size: 0.8em;
   }
 
 
